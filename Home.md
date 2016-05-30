@@ -16,5 +16,5 @@
     "Action"
   ],
   "__v": NumberInt(0),
-  "mppa_rating": "PG13"
+  "mpaa_rating": "PG13"
 }
